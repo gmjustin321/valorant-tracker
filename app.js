@@ -230,10 +230,10 @@ const flow = {
   },
 };
 
-// Drafts: [OPERATOR], [CONTACT] and the hosting details must be filled in before launch.
+// Drafts: add a private contact and the hosting provider before launch.
 const docs = {
   privacy: `<div class="page"><h1>Privacy</h1><p class="note">Draft for the planned public version. This demo doesn't collect or send any player data.</p>
-    <p>Match Review is run by [OPERATOR]. Questions or requests: [CONTACT].</p>
+    <p>Match Review is run by gmjustin321. For questions or requests, use our <a class="text" href="https://github.com/gmjustin321/valorant-tracker/issues">GitHub Issues page</a>. Posts there are public, so don't include personal details. We'll add a private contact before launch.</p>
     <h2>What we collect</h2><p>If you link your Riot account and agree, we get these from Riot:</p>
     <ul><li>Your Riot ID, account identifier and region</li><li>Your competitive match history</li><li>Match details, including kills, deaths, positions, economy and rank</li></ul>
     <p>You sign in on Riot's website. We never see or store your password.</p>
@@ -241,14 +241,14 @@ const docs = {
     <h2>Other players</h2><p>Matches include people who haven't agreed to share data with us. We remove their names before saving a match and show them only by agent. You can't search for them.</p>
     <h2>Who can see your data</h2><p>Linking makes your player data public in the sense that you allow Match Review to show it. Today only you can see your reviews. We'll ask for your agreement before changing that.</p>
     <h2>Deleting your data</h2><p>Choose <b>Unlink and delete my data</b> on your account page at any time. We delete your saved matches, reviews and trends, and stop requesting new data from Riot.</p>
-    <h2>Storage</h2><p>Data is stored with [HOSTING PROVIDER AND COUNTRY]. We keep it until you unlink.</p>
+    <h2>Storage</h2><p>We'll name our hosting provider and its country here before launch, and before any player data is saved. We keep your data until you unlink.</p>
     <h2>Map images</h2><p>Map images load from media.valorant-api.com, so that site receives your IP address when you view a map.</p></div>`,
   terms: `<div class="page"><h1>Terms</h1><p class="note">Draft for the planned public version.</p>
-    <p>Match Review is a free tool run by [OPERATOR] that helps VALORANT players learn from finished matches.</p>
+    <p>Match Review is a free tool run by gmjustin321 that helps VALORANT players learn from finished matches.</p>
     <ul><li>Link only your own Riot account.</li><li>Don't use Match Review to identify, track or harass other players.</li>
     <li>Reviews are automated estimates and can be wrong. They aren't an official rank or skill rating.</li>
     <li>The service depends on Riot's data and may change, pause or stop.</li><li>You can stop using it and delete your data at any time.</li></ul>
-    <p>Contact: [CONTACT]</p></div>`,
+    <p>Contact: <a class="text" href="https://github.com/gmjustin321/valorant-tracker/issues">GitHub Issues page</a> (posts are public)</p></div>`,
 };
 
 // ---------- shell ----------
